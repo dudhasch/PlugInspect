@@ -1,0 +1,13 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+
+// A temp folder the script created itself, a single file, and a function that only shares a name with a program.
+const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'fixture-'));
+fs.rmSync(tempDir, { recursive: true, force: true });
+fs.rmSync(path.join('out', 'report.md'));
+function rm(list, item) { return list.filter((entry) => entry !== item); }
+const rest = rm(process.argv, '-rf');

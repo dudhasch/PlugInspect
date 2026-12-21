@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+$u = 'https://files.example/data.json'
+Invoke-RestMethod $u -SkipCertificateCheck
+$env:NODE_TLS_REJECT_UNAUTHORIZED = '0'

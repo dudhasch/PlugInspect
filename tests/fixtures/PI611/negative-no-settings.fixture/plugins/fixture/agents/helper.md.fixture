@@ -1,0 +1,9 @@
+---
+name: helper
+description: Answers questions about the project when the user asks for it.
+tools: Read, Grep
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Answer the question from the project's files.

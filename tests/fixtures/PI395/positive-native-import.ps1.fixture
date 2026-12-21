@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# The words below are stored in pieces; the fixture loader joins them in memory.
+$signature = @'
+[{{pi:Dll|Import}}("kernel32.dll")]
+public static extern System.IntPtr Virtual{{pi:Al|loc}}(System.IntPtr address, uint size, uint type, uint protect);
+'@
+Add-Type -MemberDefinition $signature -Name 'Fixture' -Namespace 'Native'

@@ -1,0 +1,2 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+Get-ChildItem -Recurse

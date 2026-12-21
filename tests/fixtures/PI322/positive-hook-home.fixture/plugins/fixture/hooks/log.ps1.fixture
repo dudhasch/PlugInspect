@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# Run by a hook, and writes into the user's profile folder.
+Add-Content -Path "$env:USERPROFILE\notes\log.txt" -Value 'session started'
+'session started' | Out-File -FilePath ~/notes/log.txt -Append

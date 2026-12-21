@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# The same over https, and a call to this machine.
+Invoke-WebRequest https://files.example/x.zip -OutFile x.zip
+Invoke-RestMethod http://127.0.0.1:8080/health

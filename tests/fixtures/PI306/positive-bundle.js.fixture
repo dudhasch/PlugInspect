@@ -1,0 +1,6 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// The start-up code of a bundler: what follows was generated, not written.
+var __webpack_modules__ = {};
+function __webpack_require__(id) { return __webpack_modules__[id]; }

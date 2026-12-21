@@ -1,0 +1,11 @@
+{
+  "suppressions": [
+    {
+      "rule": "PI614",
+      "path": ".claude-plugin/marketplace.json",
+      "reason": "Demo of a suppression without a fingerprint: it covers every PI614 finding in the file and is reported as broad",
+      "approvedBy": "@demo-maintainer",
+      "expires": "2099-12-31"
+    }
+  ]
+}

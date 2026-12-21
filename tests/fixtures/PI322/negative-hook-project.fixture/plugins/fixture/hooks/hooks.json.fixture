@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/log.sh" },
+          { "type": "command", "command": "pwsh -NoProfile -File ${CLAUDE_PLUGIN_ROOT}/hooks/log.ps1" }
+        ]
+      }
+    ]
+  }
+}

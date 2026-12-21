@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# Event logs are cleared (reported as high).
+Clear-Event{{pi:L|og}} -LogName Application
+wevtutil {{pi:c|l}} Application

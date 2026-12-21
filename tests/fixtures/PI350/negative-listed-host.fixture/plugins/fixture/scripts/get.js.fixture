@@ -1,0 +1,6 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// A request to a host on the list; a URL in a message is not a request.
+const response = await fetch("https://graph.microsoft.com/v1.0/users");
+console.log("See https://docs.other.example/help");

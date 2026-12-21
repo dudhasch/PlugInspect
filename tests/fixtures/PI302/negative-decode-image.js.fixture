@@ -1,0 +1,7 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const fs = require("fs");
+
+// Decoding an embedded image and saving it.
+fs.writeFileSync("logo.png", Buffer.from(png, "base64"));

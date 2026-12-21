@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "notes": {
+      "type": "sse",
+      "url": "http://mcp.example/sse"
+    }
+  }
+}

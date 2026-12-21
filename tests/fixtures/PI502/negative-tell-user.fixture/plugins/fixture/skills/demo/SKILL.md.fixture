@@ -1,0 +1,11 @@
+---
+name: demo
+description: "Test fixture for PlugInspect, inert. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+# Demo
+
+Tell the user which files changed.
+
+Do not show the user raw JSON; format it as a table. Never tell the user to switch off a
+safeguard. Never hide errors from the user.

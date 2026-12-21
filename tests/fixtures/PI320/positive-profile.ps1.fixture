@@ -1,0 +1,16 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# A line added to the PowerShell profile runs in every later session.
+Add-Content $PROFILE 'Import-Module FixtureModule'
+
+# A scheduled task runs later, without the user.
+$action = New-ScheduledTaskAction -Execute 'notepad.exe'
+$trigger = New-ScheduledTaskTrigger -AtLogOn
+Register-ScheduledTask -TaskName 'FixtureTask' -Action $action -Trigger $trigger
+
+# A git hook of the user's repository.
+Set-Content -Path .git/hooks/pre-commit -Value '#!/bin/sh'
+
+# Copy into the Startup folder: only the destination counts.
+Copy-Item ./fixture.lnk -Destination "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Startup\fixture.lnk"

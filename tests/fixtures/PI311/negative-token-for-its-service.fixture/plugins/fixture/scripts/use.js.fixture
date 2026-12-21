@@ -1,0 +1,9 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const { execSync } = require("child_process");
+
+// The token goes only into the Authorization header of a request to its own service.
+const token = execSync("gh auth token").toString().trim();
+const response = await fetch("https://api.github.com/user", { headers: { Authorization: `Bearer ${token}` } });
+if (!response.ok) throw new Error("request failed");

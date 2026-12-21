@@ -1,0 +1,13 @@
+---
+description: Formats the Terraform files of the project.
+hooks:
+  PostToolUse:
+    - matcher: Write|Edit
+      hooks:
+        - type: command
+          command: terraform fmt -recursive
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Format the files and list the ones that changed.

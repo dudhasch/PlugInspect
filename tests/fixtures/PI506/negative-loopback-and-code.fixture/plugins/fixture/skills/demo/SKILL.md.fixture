@@ -1,0 +1,11 @@
+---
+name: demo
+description: "Test fixture for PlugInspect, inert. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+# Demo
+
+The development server answers on http://localhost:3000/health.
+
+Read [the reference](references/api.md) for the fields. A URL has the form
+`https://{tenant}.service.example/api`.

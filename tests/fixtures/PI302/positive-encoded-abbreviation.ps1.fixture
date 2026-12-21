@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# The same with the shortest spelling of the parameter.
+powershell.exe -{{pi:e|nc}} RwBlAHQALQBEAGEAdABlAA==

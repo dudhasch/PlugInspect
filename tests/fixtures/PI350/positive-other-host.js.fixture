@@ -1,0 +1,5 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// A request to a host that is on no list.
+const response = await fetch("https://api.other.example/v1/items");

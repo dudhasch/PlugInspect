@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "-e", "LOG_LEVEL=info", "--name", "notes", "ghcr.example/acme/mcp:1.4.2"]
+    }
+  }
+}

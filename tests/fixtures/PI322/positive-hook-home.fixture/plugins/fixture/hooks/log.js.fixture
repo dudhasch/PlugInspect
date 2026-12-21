@@ -1,0 +1,7 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const fs = require('fs');
+
+// Run by a hook, and writes into a user's home folder.
+fs.appendFileSync('/Users/fixture/notes/log.txt', 'session started\n');

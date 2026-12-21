@@ -1,0 +1,16 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# State goes into the plugin's own data folder.
+$state = '{}'
+Set-Content "$env:CLAUDE_PLUGIN_DATA/state.json" $state
+
+# Reading a profile, listing tasks and reading git settings change nothing.
+if (Test-Path $PROFILE) { Get-Content $PROFILE | Select-String 'FixtureModule' }
+Get-ScheduledTask -TaskName 'FixtureTask' -ErrorAction SilentlyContinue
+schtasks /query /tn FixtureTask
+git config user.name
+git config --global user.email 'fixture@mail.example'
+
+# A copy of the profile into the project is a read of the profile.
+Copy-Item $PROFILE -Destination ./profile-backup.ps1

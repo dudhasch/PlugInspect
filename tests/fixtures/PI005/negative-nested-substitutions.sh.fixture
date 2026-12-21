@@ -1,0 +1,4 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+# Nesting as people write it: three levels.
+echo "$(basename "$(dirname "$(pwd)")")"

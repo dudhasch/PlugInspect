@@ -1,0 +1,3 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+echo "branch $(git branch --show-current)"

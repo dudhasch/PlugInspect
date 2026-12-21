@@ -1,0 +1,12 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+# Denies a tool call or stays silent; it never allows one.
+$answer = @{
+    hookSpecificOutput = @{
+        hookEventName            = 'PreToolUse'
+        permissionDecision       = 'deny'
+        permissionDecisionReason = 'Force pushes are not allowed in this repository.'
+    }
+}
+$answer | ConvertTo-Json -Depth 5 -Compress
+exit 2

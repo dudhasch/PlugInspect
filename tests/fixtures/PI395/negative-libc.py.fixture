@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit(1)
+
+import ctypes
+import ctypes.util
+
+# An ordinary library call: no memory or process functions.
+libc = ctypes.CDLL(ctypes.util.find_library("c"))
+pid = libc.getpid()

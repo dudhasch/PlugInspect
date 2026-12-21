@@ -1,0 +1,6 @@
+{
+  "failOn": "critical",
+  "blockScope": "touched",
+  "allowedHosts": ["graph.microsoft.com", "login.microsoftonline.com", "management.azure.com", "api.github.com", "github.com"],
+  "downloadHosts": ["github.com", "objects.githubusercontent.com", "raw.githubusercontent.com", "registry.npmjs.org", "www.powershellgallery.com"]
+}

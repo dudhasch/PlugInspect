@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# A request to a host that is on no list.
+curl -s https://api.other.example/v1/items

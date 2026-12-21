@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Requests to hosts on the lists; a URL in a message is not a request.
+curl -s https://api.github.com/repos/o/r
+echo "See https://docs.other.example/help"

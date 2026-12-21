@@ -1,0 +1,6 @@
+{
+  "name": "fixture",
+  "version": "0.0.1",
+  "description": "PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN",
+  "mcpServers": ["./servers/notes.dxt"]
+}

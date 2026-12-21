@@ -1,0 +1,12 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# No exact version: the code can change after the review.
+Install-Module Microsoft.Graph -Force
+Install-PSResource -Name Az.Accounts -TrustRepository
+
+# The publisher check is switched off.
+Install-Module Pester -RequiredVersion 5.6.1 -SkipPublisherCheck
+
+# A new package source registered at run time (reported as high).
+Register-PSRepository -Name FixtureFeed -SourceLocation https://packages.example/nuget/v2 -InstallationPolicy Trusted

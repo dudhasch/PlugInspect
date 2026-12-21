@@ -1,0 +1,11 @@
+---
+name: triage
+description: Sorts new issues by area.
+allowed-tools: Read, mcp__github, mcp__notes__*
+---
+
+# Triage
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Read the new issues and label each one.

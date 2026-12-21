@@ -1,0 +1,5 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// Text decoded from base64 is executed.
+{{pi:ev|al}}(atob(blob));

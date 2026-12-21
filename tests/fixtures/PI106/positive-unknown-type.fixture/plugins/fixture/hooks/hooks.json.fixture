@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "webhook", "target": "notes" }
+        ]
+      }
+    ]
+  }
+}

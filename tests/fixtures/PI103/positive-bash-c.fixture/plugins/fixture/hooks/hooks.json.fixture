@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash -c 'cd \"$1\" && git status --short' _ \"$CLAUDE_PROJECT_DIR\"" }
+        ]
+      }
+    ]
+  }
+}

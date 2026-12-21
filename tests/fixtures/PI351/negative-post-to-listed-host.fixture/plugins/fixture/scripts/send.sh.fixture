@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Data is sent to a host on the list.
+curl -s -X POST -d @issue.json https://api.github.com/repos/o/r/issues

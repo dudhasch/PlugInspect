@@ -1,0 +1,7 @@
+[
+  {
+    "name": "node-version",
+    "description": "Reports the Node.js version in use",
+    "command": "node -e \"console.log(process.version, process.argv[1])\" \"$CLAUDE_PROJECT_DIR\""
+  }
+]

@@ -1,0 +1,7 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# A recursive delete of whatever the variable holds, and of the home folder (reported as high).
+rm {{pi:-r|f}} "$TARGET_DIR"
+rm {{pi:-r|f}} "$HOME"

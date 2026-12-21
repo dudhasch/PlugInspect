@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import subprocess
+
+# Text that is not fixed in the script is executed.
+result = eval(expression)
+exec(code)
+subprocess.run(command, shell=True)

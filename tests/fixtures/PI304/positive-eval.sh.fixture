@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Text that is not fixed in the script is executed.
+eval "$cmd"
+bash -c "$cmd"

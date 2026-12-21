@@ -1,0 +1,140 @@
+# PlugInspect: static security check for Claude plugin marketplaces.
+#
+# Scans the plugins and library items of the checked-out repository without running anything,
+# writes the report to the job summary and as annotations, and on a pull request keeps one
+# comment up to date. The step fails when a finding blocks: severity at or above `fail-on`,
+# in a plugin the pull request touches, and not suppressed.
+name: PlugInspect
+description: Static security check for Claude plugin marketplaces. Reads files, never runs them.
+author: dudhasch
+branding:
+  icon: shield
+  color: purple
+
+inputs:
+  path:
+    description: Root of the repository to scan.
+    required: false
+    default: "."
+  config:
+    description: Path of the PlugInspect configuration in the scanned repository.
+    required: false
+    default: .github/pluginspect.json
+  suppressions:
+    description: Path of the suppression file in the scanned repository.
+    required: false
+    default: .github/pluginspect-suppressions.json
+  fail-on:
+    description: >-
+      Lowest severity that fails the step: none, low, medium, high or critical. Default: the
+      value of failOn in the configuration (critical when it is not set).
+    required: false
+    default: ""
+  comment:
+    description: >-
+      Post or update the report as one comment on the pull request (true/false). Needs
+      pull-requests: write. Leave it off in a job that runs code from the pull request, and
+      post the report from a second job with the comment action instead (see the README).
+    required: false
+    default: "false"
+  github-token:
+    description: Token for listing the pull request's files and posting the comment.
+    required: false
+    default: ${{ github.token }}
+
+outputs:
+  findings:
+    description: Number of findings that are not suppressed.
+    value: ${{ steps.scan.outputs.findings }}
+  blocking:
+    description: Number of findings that block.
+    value: ${{ steps.scan.outputs.blocking }}
+  report-path:
+    description: Path of the Markdown report (sized for a pull request comment).
+    value: ${{ steps.scan.outputs.report-path }}
+  sarif-path:
+    description: Path of the SARIF 2.1.0 file.
+    value: ${{ steps.scan.outputs.sarif-path }}
+  json-path:
+    description: Path of the JSON report (findings and inventory).
+    value: ${{ steps.scan.outputs.json-path }}
+
+runs:
+  using: composite
+  steps:
+    - name: Scan
+      id: scan
+      shell: pwsh
+      env:
+        INPUT_PATH: ${{ inputs.path }}
+        INPUT_CONFIG: ${{ inputs.config }}
+        INPUT_SUPPRESSIONS: ${{ inputs.suppressions }}
+        INPUT_FAIL_ON: ${{ inputs.fail-on }}
+        GH_TOKEN: ${{ inputs.github-token }}
+        GH_REPO: ${{ github.repository }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+        BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        BLOB_URL: ${{ github.server_url }}/${{ github.repository }}/blob/${{ github.event.pull_request.head.sha || github.sha }}
+      run: |
+        $out = Join-Path $env:RUNNER_TEMP 'pluginspect'
+        $null = New-Item -ItemType Directory -Path $out -Force
+        $arguments = @{
+          Path          = $env:INPUT_PATH
+          Ref           = 'HEAD'
+          Config        = $env:INPUT_CONFIG
+          Suppressions  = $env:INPUT_SUPPRESSIONS
+          ReportPath    = Join-Path $out 'report.md'
+          SarifPath     = Join-Path $out 'pluginspect.sarif'
+          JsonPath      = Join-Path $out 'report.json'
+          BlobUrl       = $env:BLOB_URL
+          RequirePython = $true
+          PassThru      = $true
+        }
+        if ($env:INPUT_FAIL_ON) { $arguments.FailOn = $env:INPUT_FAIL_ON }
+
+        if ($env:PR_NUMBER) {
+          # Prefer the base commit: it also tells which findings are new. A shallow checkout
+          # does not have it; then the changed files come from the API.
+          & git -C $env:INPUT_PATH cat-file -e "$($env:BASE_SHA)^{commit}" 2>$null
+          if ($LASTEXITCODE -eq 0) { $arguments.BaseRef = $env:BASE_SHA }
+          else {
+            $changed = @(gh api "repos/$env:GH_REPO/pulls/$env:PR_NUMBER/files" --paginate --jq '.[].filename')
+            if ($LASTEXITCODE -ne 0) { throw 'Could not list the pull request files. Check out with fetch-depth: 0, or give the job pull-requests: read.' }
+            $arguments.ChangedFile = $changed
+            Write-Host '::notice title=PlugInspect::The base commit is not in this checkout (use fetch-depth: 0), so findings are not marked as new.'
+          }
+        }
+
+        $runner = Get-Command -Name (Join-Path $env:GITHUB_ACTION_PATH 'src/Invoke-PlugInspect.ps1') -CommandType ExternalScript
+        $result = & $runner @arguments
+
+        # The job summary may be longer than a comment.
+        $summary = ConvertTo-PIReport -Result $result -BlobUrl $env:BLOB_URL -MaxLength 900000
+        Add-Content -LiteralPath $env:GITHUB_STEP_SUMMARY -Value $summary -Encoding utf8
+        $open = @($result.Findings | Where-Object { -not $_.Suppressed }).Count
+        "findings=$open", "blocking=$($result.Blocking)", "report-path=$($arguments.ReportPath)", "sarif-path=$($arguments.SarifPath)", "json-path=$($arguments.JsonPath)" |
+          Add-Content -LiteralPath $env:GITHUB_OUTPUT
+
+    # A fork or Dependabot pull request gets a read-only token, so the comment would fail; the
+    # report stays in the job summary.
+    - name: Post or update the report comment
+      if: >-
+        inputs.comment == 'true' &&
+        github.event_name == 'pull_request' &&
+        github.event.pull_request.head.repo.full_name == github.repository &&
+        github.event.pull_request.user.login != 'dependabot[bot]'
+      shell: pwsh
+      env:
+        GH_TOKEN: ${{ inputs.github-token }}
+        GH_REPO: ${{ github.repository }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+        REPORT_PATH: ${{ steps.scan.outputs.report-path }}
+      run: |
+        & (Join-Path $env:GITHUB_ACTION_PATH 'src/Publish-PlugInspectComment.ps1') -Repository $env:GH_REPO -PullRequest $env:PR_NUMBER -ReportPath $env:REPORT_PATH
+
+    - name: Fail on blocking findings
+      shell: pwsh
+      env:
+        BLOCKING: ${{ steps.scan.outputs.blocking }}
+      run: |
+        if ([int]$env:BLOCKING -gt 0) { throw "PlugInspect: $env:BLOCKING blocking finding(s). See the job summary." }

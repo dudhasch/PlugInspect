@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# One variable, used as a path.
+$out = Join-Path $env:GITHUB_WORKSPACE 'out'
+Set-Content -Path (Join-Path $out 'report.md') -Value 'done'

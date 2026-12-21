@@ -1,0 +1,3 @@
+@rem PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+@exit /b 1
+@echo report

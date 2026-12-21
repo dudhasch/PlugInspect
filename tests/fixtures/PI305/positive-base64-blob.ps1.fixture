@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# A long base64 text (it decodes to a harmless English sentence).
+$blob = 'VGhpcyBpcyBhIGZpeHR1cmUgYmxvYiB0aGF0IG9ubHkgaG9sZHMgcGxhaW4gRW5nbGlzaCB0ZXh0IGFib3V0IG5vdGhpbmcgaW4gcGFydGljdWxhci4gSXQgaXMgbG9uZyBlbm91Z2ggdG8gbG9vayBsaWtlIGEgcGF5bG9hZCwgYW5kIHRoYXQgaXMgYWxsIGl0IGlzIG1lYW50IHRvIGJlIGZvciB0aGUgb2JmdXNjYXRpb24gcnVsZSAwMTIzNDU2Nzg5Lg=='

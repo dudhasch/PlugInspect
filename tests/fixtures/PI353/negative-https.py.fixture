@@ -1,0 +1,8 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import requests
+
+# The same over https, and a call to this machine.
+requests.get("https://files.example/x.zip")
+requests.get("http://127.0.0.1:8080/health")

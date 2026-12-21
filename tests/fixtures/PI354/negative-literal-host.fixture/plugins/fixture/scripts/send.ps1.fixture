@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# An upload to a literal host on the list, and a GET to a variable destination.
+Invoke-RestMethod https://graph.microsoft.com/v1.0/users -Method Post -Body $b
+Invoke-RestMethod $Url

@@ -1,0 +1,11 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Works in the user's own folders with ordinary permissions.
+mkdir -p "$HOME/.local/bin"
+cp fixture-tool "$HOME/.local/bin/"
+chmod 755 "$HOME/.local/bin/fixture-tool"
+chmod +x ./run.sh
+chmod 0644 ./config.json
+id -u

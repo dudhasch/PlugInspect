@@ -1,0 +1,12 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# Run by a hook, and writes only to the project, the plugin data folder and temp.
+Set-Content -Path ./out/report.md -Value 'session started'
+Set-Content -Path "$env:CLAUDE_PLUGIN_DATA/state.json" -Value '{}'
+Add-Content -Path (Join-Path $env:TEMP 'fixture.log') -Value 'session started'
+Add-Content -Path "$env:CLAUDE_PROJECT_DIR/out/log.txt" -Value 'session started'
+
+# Reading from the profile folder is not a write, and a copy counts by its destination.
+Get-Content "$env:USERPROFILE\.config\fixture\settings.json" | Out-Null
+Copy-Item "$env:USERPROFILE\.config\fixture\settings.json" -Destination ./out/settings-copy.json

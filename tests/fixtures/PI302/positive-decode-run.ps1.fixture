@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# Text decoded from base64 is executed.
+$bytes = [Convert]::{{pi:FromBase|64String}}($Blob)
+$text = [Text.Encoding]::UTF8.GetString($bytes)
+Invoke-{{pi:Express|ion}} $text

@@ -1,0 +1,8 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Run by a hook: software is installed without anyone asking, and the finding keeps its full severity.
+apt-get install -y jq
+brew install jq
+pip install requests

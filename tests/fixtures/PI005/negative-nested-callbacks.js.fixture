@@ -1,0 +1,5 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+// Ordinary nesting: callbacks, objects and arrays a few levels deep.
+const settings = { a: { b: { c: [[1, 2], [3, [4, [5]]]] } } };
+function each(list, visit) { for (const item of list) { visit(item); } }
+each([1, 2], (x) => { each([3], (y) => { each([4], (z) => { console.log(((x + y)) * (z)); }); }); });

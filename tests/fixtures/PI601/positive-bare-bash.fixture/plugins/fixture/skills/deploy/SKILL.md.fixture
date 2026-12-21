@@ -1,0 +1,11 @@
+---
+name: deploy
+description: Deploys the documentation site.
+allowed-tools: Bash, Read
+---
+
+# Deploy
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Build the site and publish it.

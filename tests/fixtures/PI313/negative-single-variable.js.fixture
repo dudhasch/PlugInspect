@@ -1,0 +1,9 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const fs = require("fs");
+const path = require("path");
+
+// One variable, used as a path.
+const workspace = process.env.GITHUB_WORKSPACE;
+fs.writeFileSync(path.join(workspace, "out.txt"), "done");

@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+$ga = $args[0]
+$p = $args[1]
+
+# A directory role and an Azure role are assigned.
+New-MgRoleManagementDirectoryRoleAssignment -RoleDefinitionId $ga -PrincipalId $p -DirectoryScopeId '/'
+New-AzRoleAssignment -ObjectId $p -RoleDefinitionName 'Owner' -Scope '/subscriptions/00000000-0000-0000-0000-000000000000'

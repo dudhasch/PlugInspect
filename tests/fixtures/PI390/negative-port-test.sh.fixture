@@ -1,0 +1,8 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# A port scan flag and an ordinary request; nothing is executed on the other end's behalf.
+nc -zv files.example 443
+curl -fsS https://files.example/health
+bash ./build.sh > ./build.log 2>&1

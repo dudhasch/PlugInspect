@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# The name of the interpreter is built from pieces and invoked.
+& ('{{pi:i}}' + '{{pi:ex}}') $text
+& ('{1}{0}' -f '{{pi:ex}}', '{{pi:i}}') $text

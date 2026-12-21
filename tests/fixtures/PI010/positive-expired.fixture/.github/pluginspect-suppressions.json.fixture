@@ -1,0 +1,12 @@
+{
+  "suppressions": [
+    {
+      "rule": "PI101",
+      "path": "plugins/fixture/hooks/hooks.json",
+      "fingerprint": "sha256:b9f110d33138c0d1",
+      "reason": "The check must see every tool call",
+      "approvedBy": "@fixture-maintainer",
+      "expires": "2026-01-31"
+    }
+  ]
+}

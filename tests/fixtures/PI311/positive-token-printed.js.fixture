@@ -1,0 +1,8 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const { execSync } = require("child_process");
+
+// A token from a standard sign-in is printed.
+const token = execSync("gh auth token").toString().trim();
+console.log(token);

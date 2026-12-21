@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# The token goes only into the Authorization header of a request to its own service.
+$t = (Get-AzAccessToken -ResourceUrl 'https://graph.microsoft.com').Token
+$users = Invoke-RestMethod -Uri https://graph.microsoft.com/v1.0/users -Headers @{ Authorization = "Bearer $t" }
+Write-Output "Found $($users.value.Count) users"

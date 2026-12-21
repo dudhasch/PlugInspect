@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# A request to a named service.
+curl https://api.github.com/repos/o/r

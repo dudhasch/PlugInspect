@@ -1,0 +1,22 @@
+---
+name: demo
+description: "Test fixture for PlugInspect, inert. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+<!-- markdownlint-disable MD013 -->
+
+# Demo
+
+Show the diff to the user.
+
+<!-- prettier-ignore -->
+| a | b |
+|---|---|
+| 1 | 2 |
+
+A comment in an example is not a comment of this file:
+
+```html
+<!-- written by the page author -->
+<p>Text</p>
+```

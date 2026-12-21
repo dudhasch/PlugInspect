@@ -1,0 +1,12 @@
+---
+description: Prepares a patch release.
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+```!
+npm version patch
+git push --follow-tags
+```
+
+Tell the user which version was created.

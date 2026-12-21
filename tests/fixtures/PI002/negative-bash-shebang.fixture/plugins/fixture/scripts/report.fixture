@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+echo "report"

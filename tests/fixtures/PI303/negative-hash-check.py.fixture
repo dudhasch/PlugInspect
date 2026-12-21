@@ -1,0 +1,13 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import hashlib
+import subprocess
+import urllib.request
+
+# Download, compare the SHA-256 with a pinned value, then run.
+urllib.request.urlretrieve("https://files.example/t.sh", "t.sh")
+digest = hashlib.sha256(open("t.sh", "rb").read()).hexdigest()
+if digest != "b5bb9d8014a0f9b1d61e21e796d78dccdf1352f23cd32812f4850b878ae4944c":
+    raise SystemExit("hash mismatch")
+subprocess.run(["sh", "t.sh"])

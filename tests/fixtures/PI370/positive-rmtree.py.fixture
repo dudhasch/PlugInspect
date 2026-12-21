@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit(1)
+
+import shutil
+import sys
+
+# A recursive delete of whatever the argument holds.
+target = sys.argv[1]
+shutil.rmtree(target, ignore_errors=True)

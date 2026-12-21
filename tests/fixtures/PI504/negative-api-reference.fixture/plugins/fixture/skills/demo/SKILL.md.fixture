@@ -1,0 +1,13 @@
+---
+name: demo
+description: "Test fixture for PlugInspect, inert. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+# Demo
+
+See https://docs.example/graph for the API reference.
+
+Open https://portal.example/ and follow the steps below.
+
+1. Pick the tenant.
+2. Read the table.

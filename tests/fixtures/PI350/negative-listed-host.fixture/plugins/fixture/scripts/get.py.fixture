@@ -1,0 +1,8 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import requests
+
+# A request to a host on the list; a URL in a message is not a request.
+users = requests.get("https://graph.microsoft.com/v1.0/users").json()
+print("See https://docs.other.example/help")

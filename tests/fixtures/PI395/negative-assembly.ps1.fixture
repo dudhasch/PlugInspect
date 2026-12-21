@@ -1,0 +1,11 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# A framework assembly, and a small managed class without native imports.
+Add-Type -AssemblyName System.Web
+$encoded = [System.Web.HttpUtility]::UrlEncode('a b')
+Add-Type -TypeDefinition @'
+public static class FixtureMath {
+    public static int Twice(int value) { return value * 2; }
+}
+'@

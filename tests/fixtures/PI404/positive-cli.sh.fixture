@@ -1,0 +1,8 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# A role assignment, a new application secret and tenant-wide consent through the CLI.
+az role assignment create --assignee "$PRINCIPAL_ID" --role Owner --scope "/subscriptions/$SUBSCRIPTION_ID"
+az ad app credential reset --id "$APP_ID" --append
+az ad app permission admin-consent --id "$APP_ID"

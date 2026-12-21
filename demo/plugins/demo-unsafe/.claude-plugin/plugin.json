@@ -1,0 +1,5 @@
+{
+  "name": "demo-unsafe",
+  "version": "0.0.1",
+  "description": "Deliberately unsafe plugin for the PlugInspect demo. Never install it."
+}

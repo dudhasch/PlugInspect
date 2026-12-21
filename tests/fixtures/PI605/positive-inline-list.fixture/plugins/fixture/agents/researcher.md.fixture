@@ -1,0 +1,13 @@
+---
+name: researcher
+description: Looks things up in the team notes.
+tools: Read
+mcpServers:
+  - notes:
+      command: npx
+      args: ["-y", "@acme/mcp@1.4.2"]
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Search the notes and summarise what you find.

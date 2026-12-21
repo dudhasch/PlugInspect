@@ -1,0 +1,15 @@
+---
+name: demo
+description: "Test fixture for PlugInspect, inert. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+# Demo
+
+Compare the SHA-256 of the download with
+`0b8ac33c6076033c49c157e53c8f400cfdcb438156033cee1f477108c093bb5f`.
+
+The placeholder tenant is 11111111-2222-3333-4444-555555555555.
+
+![The logo](assets/images/brand/logo-large-transparent.png)
+
+----------------------------------------------------------------------------------------------------------------------------------

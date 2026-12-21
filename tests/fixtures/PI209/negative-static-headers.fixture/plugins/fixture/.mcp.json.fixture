@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "notes": {
+      "type": "http",
+      "url": "https://mcp.tools.example/mcp",
+      "headers": {
+        "X-Client": "fixture"
+      }
+    }
+  }
+}

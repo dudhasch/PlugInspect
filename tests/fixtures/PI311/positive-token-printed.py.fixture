@@ -1,0 +1,8 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import subprocess
+
+# A token from a standard sign-in is printed.
+token = subprocess.check_output(["gh", "auth", "token"], text=True).strip()
+print(token)

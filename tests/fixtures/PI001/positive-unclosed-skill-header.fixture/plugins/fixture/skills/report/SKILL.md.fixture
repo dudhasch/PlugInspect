@@ -1,0 +1,10 @@
+---
+name: report
+description: Summarises the open pull requests of the repository.
+allowed-tools: Read
+
+# Report
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+The header above has no closing line, so its tool grants cannot be read.

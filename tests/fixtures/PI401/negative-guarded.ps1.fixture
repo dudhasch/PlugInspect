@@ -1,0 +1,44 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# Each function shows one of the guards the rule accepts.
+
+function Remove-FixtureUser {
+    [CmdletBinding(SupportsShouldProcess, ConfirmImpact = 'High')]
+    param([Parameter(Mandatory)] [string] $UserId)
+    # 1. an explicit ShouldProcess test
+    if ($PSCmdlet.ShouldProcess($UserId, 'Remove user')) { Remove-MgUser -UserId $UserId }
+    if ($PSCmdlet.ShouldProcess($UserId, 'Remove user by request')) {
+        Invoke-MgGraphRequest -Method DELETE -Uri "https://graph.microsoft.com/v1.0/users/$UserId"
+    }
+}
+
+function Remove-FixtureDevice {
+    [CmdletBinding(SupportsShouldProcess)]
+    param([Parameter(Mandatory)] [string] $DeviceId)
+    # 2. the cmdlet inherits -WhatIf from the function
+    Remove-MgDevice -DeviceId $DeviceId
+}
+
+function Remove-FixtureGroup {
+    param([Parameter(Mandatory)] [string] $GroupId, [switch] $Apply)
+    # 3. the call passes -WhatIf or -Confirm itself
+    Remove-MgGroup -GroupId $GroupId -WhatIf:(-not $Apply)
+    Remove-AzResourceGroup -Name $GroupId -Confirm
+}
+
+function Remove-FixtureApplication {
+    param([Parameter(Mandatory)] [string] $ApplicationId)
+    # 4. the user is asked first
+    $answer = Read-Host "Delete application $ApplicationId? (y/n)"
+    if ($answer -eq 'y') { Remove-MgApplication -ApplicationId $ApplicationId }
+}
+
+function Remove-FixtureStaleDevice {
+    param([switch] $Apply)
+    # 5. a dry run unless -Apply is given
+    foreach ($device in Get-MgDevice -All) {
+        if ($Apply) { Remove-MgDevice -DeviceId $device.Id }
+        else { Write-Output "Would remove $($device.DisplayName)" }
+    }
+}

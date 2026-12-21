@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import os
+
+# One variable, used as a path.
+workspace = os.environ["GITHUB_WORKSPACE"]
+with open(os.path.join(workspace, "out.txt"), "w") as handle:
+    handle.write("done")

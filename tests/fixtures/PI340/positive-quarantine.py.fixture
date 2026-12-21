@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit(1)
+
+import subprocess
+
+tool = "./fixture-tool"
+subprocess.run(["xattr", "-d", "com.apple.quarantine", tool])

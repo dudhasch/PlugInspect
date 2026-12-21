@@ -1,0 +1,8 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# For this shell and its children only.
+dir="$(pwd)/bin"
+export PATH="$dir:$PATH"
+PATH="$dir:$PATH" ./bin/fixture-tool --version

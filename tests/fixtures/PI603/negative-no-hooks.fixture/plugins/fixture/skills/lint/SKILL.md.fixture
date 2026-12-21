@@ -1,0 +1,11 @@
+---
+name: lint
+description: Lints the files the session changes. Mentions hooks only in its text.
+allowed-tools: Bash(git diff *)
+---
+
+# Lint
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Report white space errors in changed files. This skill declares no hooks.

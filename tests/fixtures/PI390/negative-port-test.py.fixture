@@ -1,0 +1,12 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit(1)
+
+import socket
+import subprocess
+
+# A reachability test, and a fixed command that is no shell.
+probe = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+probe.settimeout(2)
+reachable = probe.connect_ex(("files.example", 443)) == 0
+probe.close()
+subprocess.run(["git", "status"], check=True)

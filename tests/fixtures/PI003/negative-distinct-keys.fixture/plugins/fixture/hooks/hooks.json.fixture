@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "git status --short", "timeout": 5 },
+          { "type": "command", "command": "git log -1 --oneline", "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}

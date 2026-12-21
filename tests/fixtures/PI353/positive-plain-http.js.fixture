@@ -1,0 +1,5 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// A request over a connection that is not encrypted.
+const response = await fetch("http://files.example/x.zip");

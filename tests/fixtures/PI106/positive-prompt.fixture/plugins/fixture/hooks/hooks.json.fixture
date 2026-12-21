@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "prompt", "prompt": "Check whether every changed file has a test. Answer with ok or with the missing tests." }
+        ]
+      }
+    ]
+  }
+}

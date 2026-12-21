@@ -1,0 +1,11 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# No exact version: the code can change after the review.
+pip install requests
+python3 -m pip install "pyyaml>=6"
+npm install -g typescript
+
+# Another package index (reported as high).
+pip install --index-url https://packages.example/simple fixture-package==1.0.0

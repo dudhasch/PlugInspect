@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Decoding a certificate into a file.
+echo "$CERT_B64" | base64 -d > cert.pem

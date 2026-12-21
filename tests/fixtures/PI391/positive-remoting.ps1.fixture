@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# The words below are stored in pieces; the fixture loader joins them in memory.
+Enable-PS{{pi:Remo|ting}} -Force
+Set-Item WSMan:\localhost\Client\{{pi:Trusted|Hosts}} '*'
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name f{{pi:Deny|TSConnections}} -Value 0

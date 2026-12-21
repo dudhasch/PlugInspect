@@ -1,0 +1,10 @@
+---
+name: fixer
+description: Fixes failing tests.
+tools: Read, Edit, Bash
+permissionMode: bypassPermissions
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Find the failing tests and fix them.

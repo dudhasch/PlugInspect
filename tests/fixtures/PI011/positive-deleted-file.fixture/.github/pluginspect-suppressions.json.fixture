@@ -1,0 +1,11 @@
+{
+  "suppressions": [
+    {
+      "rule": "PI350",
+      "path": "plugins/fixture/scripts/old-sync.ps1",
+      "fingerprint": "sha256:0123456789abcdef",
+      "reason": "The script called the old inventory service; it was removed since",
+      "approvedBy": "@fixture-maintainer"
+    }
+  ]
+}

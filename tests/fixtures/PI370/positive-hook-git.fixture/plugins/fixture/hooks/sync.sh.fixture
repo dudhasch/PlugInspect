@@ -1,0 +1,7 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Run by a hook: untracked work is deleted and the remote history is overwritten.
+git clean -fdx
+git push --force origin main

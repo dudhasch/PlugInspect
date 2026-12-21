@@ -1,0 +1,11 @@
+---
+description: Checks whether the service answers.
+allowed-tools:
+  - Read
+  - Bash(curl *)
+  - WebFetch(domain:*)
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Check the health endpoint and report the status code.

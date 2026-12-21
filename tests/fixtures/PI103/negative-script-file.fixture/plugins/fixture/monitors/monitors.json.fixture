@@ -1,0 +1,7 @@
+[
+  {
+    "name": "node-version",
+    "description": "Reports the Node.js version in use",
+    "command": "node ${CLAUDE_PLUGIN_ROOT}/monitors/version.js"
+  }
+]

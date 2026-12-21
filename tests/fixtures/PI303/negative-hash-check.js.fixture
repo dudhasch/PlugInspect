@@ -1,0 +1,7 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const { execSync } = require("child_process");
+
+// Download, check the SHA-256 against a pinned list, then run.
+execSync("curl -fsSL -o t.sh https://files.example/t.sh && sha256sum -c t.sh.sha256 && sh t.sh");

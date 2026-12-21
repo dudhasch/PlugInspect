@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# A SHA-256 and a GUID are not hidden content.
+$expected = 'b5bb9d8014a0f9b1d61e21e796d78dccdf1352f23cd32812f4850b878ae4944c'
+$tenant = '11111111-2222-3333-4444-555555555555'
+Get-ChildItem -Path . -Recurse

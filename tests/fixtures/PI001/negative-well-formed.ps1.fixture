@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+function Get-FixtureDate {
+    Get-Date
+}
+Get-FixtureDate

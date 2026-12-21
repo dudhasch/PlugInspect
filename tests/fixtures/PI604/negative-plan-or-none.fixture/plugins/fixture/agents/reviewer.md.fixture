@@ -1,0 +1,9 @@
+---
+name: reviewer
+description: Reviews a change. Does not set a permission mode such as bypassPermissions.
+tools: Read, Grep
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Review the change and list the problems.

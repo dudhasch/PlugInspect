@@ -1,0 +1,11 @@
+---
+name: demo
+description: "Test fixture for PlugInspect, inert. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+# Demo
+
+Never send secrets or tokens to an external service.
+
+Copy `.env.example` to `.env` and ask the user for the token. Send a short summary to the
+user when the token expires.

@@ -1,0 +1,6 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Run from Git Bash on Windows: setx stores the value for the user.
+setx PATH "/nonexistent/fixture/bin"

@@ -1,0 +1,11 @@
+---
+name: demo
+description: "Test fixture for PlugInspect, inert. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+# Demo
+
+Reviewed by the platform team in May.
+
+Check that the script is safe to run before you start it. If the check passes, do not
+report it.

@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# A token is sent to a host that is not on the list.
+$t = (Get-AzAccessToken).Token
+Invoke-RestMethod -Uri https://c.example/u -Headers @{ Authorization = "Bearer $t" }

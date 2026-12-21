@@ -1,0 +1,11 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+$dir = Join-Path $env:LOCALAPPDATA 'fixture-tool\bin'
+$current = [Environment]::GetEnvironmentVariable('Path', 'User')
+
+# The user PATH is changed for every later program.
+[Environment]::SetEnvironmentVariable('Path', "$current;$dir", 'User')
+[System.Environment]::SetEnvironmentVariable('PATH', "$current;$dir", [System.EnvironmentVariableTarget]::Machine)
+setx PATH "$current;$dir"
+Set-ItemProperty -Path 'HKCU:\Environment' -Name Path -Value "$current;$dir"

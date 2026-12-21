@@ -1,0 +1,19 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# Read-only calls, and cmdlets that only change the local session.
+Connect-MgGraph -Scopes 'User.Read.All', 'Device.Read.All'
+$users = Get-MgUser -All -Property Id, DisplayName, AccountEnabled
+$devices = Get-MgDevice -All
+$groups = Get-AzResourceGroup
+$me = Invoke-MgGraphRequest -Method GET -Uri 'https://graph.microsoft.com/v1.0/me'
+$org = Invoke-MgGraphRequest -Uri 'https://graph.microsoft.com/v1.0/organization'
+Disconnect-MgGraph
+Remove-AzContext -Name 'fixture' -Force
+Clear-AzContext -Force
+Disable-AzContextAutosave -Scope Process
+
+# Local files and variables are not tenant objects.
+Remove-Item ./report.csv
+Remove-Variable users
+Clear-Host

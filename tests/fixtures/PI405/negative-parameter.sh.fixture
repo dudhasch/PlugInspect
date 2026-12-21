@@ -1,0 +1,8 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# The tenant and the subscription come from the caller.
+az login --tenant "$TENANT_ID"
+az account set --subscription "$SUBSCRIPTION_ID"
+az account show

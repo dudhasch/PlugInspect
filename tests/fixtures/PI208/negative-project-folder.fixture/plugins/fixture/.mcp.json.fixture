@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "files": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem@2025.1.14", "${CLAUDE_PROJECT_DIR}/docs"]
+    },
+    "notes": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "-v", "${CLAUDE_PROJECT_DIR}/docs:/docs:ro", "ghcr.example/acme/mcp@sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+---
+name: report
+description: Builds the monthly report.
+allowed-tools: Read, Bash(python:*), Bash(git status *)
+---
+
+# Report
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Run the report script and summarise its output.

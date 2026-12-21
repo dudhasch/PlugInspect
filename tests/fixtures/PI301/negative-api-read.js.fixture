@@ -1,0 +1,7 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// A request whose answer is parsed as JSON.
+const response = await fetch("https://graph.microsoft.com/v1.0/me");
+const me = await response.json();
+console.log(me.displayName);

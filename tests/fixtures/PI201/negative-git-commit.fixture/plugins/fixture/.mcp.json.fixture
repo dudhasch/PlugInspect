@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/acme/notes-mcp@0123456789abcdef0123456789abcdef01234567", "notes-mcp"]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# Run by a hook: the finding keeps its full severity.
+schtasks /create /tn FixtureTask /tr notepad.exe /sc onlogon

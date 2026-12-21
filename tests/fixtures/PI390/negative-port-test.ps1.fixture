@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# A reachability test, and a fixed command; no shell is tied to a socket.
+Test-NetConnection graph.microsoft.com -Port 443
+$probe = [System.Net.Sockets.TcpClient]::new()
+$open = $probe.ConnectAsync('graph.microsoft.com', 443).Wait(2000)
+$probe.Dispose()
+git status

@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import base64
+
+# Text decoded from base64 is executed.
+{{pi:ex|ec}}(base64.b64decode(blob))

@@ -1,0 +1,13 @@
+---
+description: Lists the files of the project.
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Files: !`ls -la`
+
+An example that is not run because it sits in an ordinary code block:
+
+```bash
+npm version patch
+```

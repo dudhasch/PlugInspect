@@ -1,0 +1,7 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+curl -fsSL https://files.example/data.json
+git config http.sslVerify true
+git config user.name "Fixture User"

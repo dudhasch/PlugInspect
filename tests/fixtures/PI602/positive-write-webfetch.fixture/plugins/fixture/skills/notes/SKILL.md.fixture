@@ -1,0 +1,11 @@
+---
+name: notes
+description: Collects release notes from the web and writes them to a file.
+allowed-tools: Write, WebFetch
+---
+
+# Notes
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Collect the release notes and write them to the changelog.

@@ -1,0 +1,15 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+$dir = Join-Path $PSScriptRoot 'bin'
+
+# For this process only.
+$env:PATH = "$dir;$env:PATH"
+[Environment]::SetEnvironmentVariable('Path', "$dir;$env:Path", 'Process')
+[Environment]::SetEnvironmentVariable('Path', "$dir;$env:Path")
+
+# Reading the user PATH, and storing another variable, do not change PATH.
+$userPath = [Environment]::GetEnvironmentVariable('Path', 'User')
+[Environment]::SetEnvironmentVariable('FIXTURE_HOME', $dir, 'User')
+setx FIXTURE_HOME $dir
+Get-ItemProperty -Path 'HKCU:\Environment' -Name Path

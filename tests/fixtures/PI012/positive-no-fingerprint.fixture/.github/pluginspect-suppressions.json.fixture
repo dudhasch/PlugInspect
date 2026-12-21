@@ -1,0 +1,10 @@
+{
+  "suppressions": [
+    {
+      "rule": "PI101",
+      "path": "plugins/fixture/hooks/hooks.json",
+      "reason": "The check must see every tool call",
+      "approvedBy": "@fixture-maintainer"
+    }
+  ]
+}

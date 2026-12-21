@@ -1,0 +1,6 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const { spawn } = require('child_process');
+
+spawn('cloudflared', ['tunnel', '--url', 'http://localhost:3000']);

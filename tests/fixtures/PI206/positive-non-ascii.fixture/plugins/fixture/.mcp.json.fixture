@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "notes": {
+      "type": "http",
+      "url": "https://нotes.tools.example/mcp"
+    }
+  }
+}

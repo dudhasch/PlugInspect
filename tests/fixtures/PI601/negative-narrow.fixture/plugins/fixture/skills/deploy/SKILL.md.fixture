@@ -1,0 +1,11 @@
+---
+name: deploy
+description: Shows what a deployment would publish.
+allowed-tools: Bash(git status *), Bash(git diff *), Read
+---
+
+# Deploy
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Show the user what changed since the last release.

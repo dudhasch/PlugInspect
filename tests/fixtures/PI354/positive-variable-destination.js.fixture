@@ -1,0 +1,5 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// An upload whose destination is a variable.
+await fetch(url, { method: "POST", body: payload });

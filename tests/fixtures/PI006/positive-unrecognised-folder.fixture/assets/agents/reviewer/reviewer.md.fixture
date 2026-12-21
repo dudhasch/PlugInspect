@@ -1,0 +1,6 @@
+---
+name: reviewer
+description: "Reviews a change. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+Read the diff and list what looks wrong.

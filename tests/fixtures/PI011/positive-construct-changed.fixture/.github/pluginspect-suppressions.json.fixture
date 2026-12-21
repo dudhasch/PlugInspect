@@ -1,0 +1,11 @@
+{
+  "suppressions": [
+    {
+      "rule": "PI101",
+      "path": "plugins/fixture/hooks/hooks.json",
+      "fingerprint": "sha256:b9f110d33138c0d1",
+      "reason": "Approved for the hook on PreToolUse; the hook was moved to PostToolUse since",
+      "approvedBy": "@fixture-maintainer"
+    }
+  ]
+}

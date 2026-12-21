@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# A made-up identifier that begins with the name of the Windows script-scanning interface.
+# The rule matches the whole family by that beginning; no real marker is stored here.
+$field = 'amsiExampleFlag'
+Write-Verbose $field

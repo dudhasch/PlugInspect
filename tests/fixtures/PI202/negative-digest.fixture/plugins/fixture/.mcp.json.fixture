@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "-e", "LOG_LEVEL=info", "--name", "notes", "ghcr.example/acme/mcp@sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"]
+    },
+    "notes-tagged": {
+      "command": "podman",
+      "args": ["run", "-i", "--rm", "ghcr.example/acme/mcp:1.4.2@sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"]
+    }
+  }
+}

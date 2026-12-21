@@ -1,0 +1,15 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Run by a hook, and writes only to the project, the plugin data folder and temp.
+mkdir -p ./out
+echo "session started" > ./out/report.md
+echo '{}' > "${CLAUDE_PLUGIN_DATA}/state.json"
+echo "session started" >> "${TMPDIR:-/tmp}/fixture.log"
+echo "session started" >> /tmp/fixture.log
+date > /dev/null
+
+# Reading from the home folder is not a write, and a copy counts by its destination.
+cat ~/.config/fixture/settings.json
+cp ~/.config/fixture/settings.json ./out/settings-copy.json

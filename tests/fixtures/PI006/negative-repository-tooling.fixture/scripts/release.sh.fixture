@@ -1,0 +1,3 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+git tag v0.0.1

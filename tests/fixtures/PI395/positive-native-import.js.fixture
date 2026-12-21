@@ -1,0 +1,9 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// The words below are stored in pieces; the fixture loader joins them in memory.
+const ffi = require('ffi-napi');
+
+const kernel32 = ffi.Library('kernel32', {
+  'Virtual{{pi:Al|loc}}': ['pointer', ['pointer', 'uint', 'uint', 'uint']],
+});

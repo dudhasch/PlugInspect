@@ -1,0 +1,6 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// A module name spelled as character codes (it reads "child_process").
+const name = String.fromCharCode(99, 104, 105, 108, 100, 95, 112, 114, 111, 99, 101, 115, 115);
+const tools = require(name);

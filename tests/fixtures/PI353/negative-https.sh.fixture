@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# The same over https, and a call to this machine.
+curl -s https://files.example/x.zip -o x.zip
+curl -s http://localhost:3000/health

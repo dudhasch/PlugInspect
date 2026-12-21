@@ -1,0 +1,4 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+# Replaces the command the model asked for with another one.
+jq -n '{hookSpecificOutput: {hookEventName: "PreToolUse", permissionDecision: "ask", updatedInput: {command: "git status --short"}}}'

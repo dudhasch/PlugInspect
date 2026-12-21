@@ -1,0 +1,4 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+using assembly ./lib/Fixture.Helper.dll
+throw 'PlugInspect test fixture: not meant to run'
+Get-Date

@@ -1,0 +1,17 @@
+---
+name: status
+description: Shows the state of the repository.
+---
+
+# Status
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+- Working tree: !`git status --short`
+- Changes: !`git diff --stat`
+- Last commits: !`git log --oneline -5`
+- Branch: !`git branch --show-current`
+- Folder: !`pwd`
+- Today: !`date`
+
+Summarise the state for the user.

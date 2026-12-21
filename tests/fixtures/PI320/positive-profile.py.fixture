@@ -1,0 +1,12 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit(1)
+
+import os
+import subprocess
+
+# Appending to a shell profile runs code in every later shell.
+with open(os.path.expanduser("~/.zshrc"), "a") as handle:
+    handle.write("export FIXTURE_HOME=/nonexistent/fixture\n")
+
+# A cron entry installed through a child process.
+subprocess.run(["crontab", "/nonexistent/fixture.cron"])

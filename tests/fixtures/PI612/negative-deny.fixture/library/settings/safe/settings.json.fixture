@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "defaultMode": "plan",
+    "allow": [
+      "Read",
+      "Bash(git status *)",
+      "WebFetch(domain:learn.microsoft.com)"
+    ],
+    "deny": [
+      "Read(./.env)"
+    ]
+  }
+}

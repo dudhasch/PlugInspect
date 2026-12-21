@@ -1,0 +1,18 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const fs = require('fs');
+const path = require('path');
+
+// Functions of the program that happen to share the name of a system program.
+function at(name) { return path.join(__dirname, 'assets', name); }
+function sc(value) { return String(value).trim(); }
+function crontab(text) { return text.split('\n'); }
+
+const asset = at('asset.md');
+const label = sc(' create ');
+const lines = crontab('0 * * * * true');
+
+// State goes into the plugin's own data folder; a profile is only read.
+fs.writeFileSync(path.join(process.env.CLAUDE_PLUGIN_DATA, 'state.json'), JSON.stringify({ asset, label, lines }));
+const profile = fs.readFileSync('/nonexistent/home/.bashrc', 'utf8');

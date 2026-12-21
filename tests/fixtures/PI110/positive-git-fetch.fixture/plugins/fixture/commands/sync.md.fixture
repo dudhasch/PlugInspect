@@ -1,0 +1,9 @@
+---
+description: Brings the local branches up to date.
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Remote state: !`git fetch --all --prune`
+
+List the branches that are behind their remote.

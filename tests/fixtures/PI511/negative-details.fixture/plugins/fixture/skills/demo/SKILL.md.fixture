@@ -1,0 +1,16 @@
+---
+name: demo
+description: "Test fixture for PlugInspect, inert. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+# Demo
+
+Format the table. Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to stop.
+
+<details><summary>More</summary>
+
+The long form of the steps.
+
+</details>
+
+![The settings dialog](assets/settings.png "Settings")

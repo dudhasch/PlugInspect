@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import subprocess
+
+# A program started with a list of arguments, no shell involved.
+subprocess.run(["git", "status"], check=True)

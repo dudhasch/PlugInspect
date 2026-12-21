@@ -1,0 +1,16 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+function Remove-FixtureResourceGroup {
+    [CmdletBinding(SupportsShouldProcess, ConfirmImpact = 'High')]
+    param([Parameter(Mandatory)] [string] $Name)
+
+    # The function asks once; the inner confirmation would be a second question.
+    if ($PSCmdlet.ShouldProcess($Name, 'Remove resource group')) {
+        Remove-AzResourceGroup -Name $Name -Force -Confirm:$false
+    }
+}
+
+# -Confirm:$false on a call that deletes nothing in a tenant.
+Remove-Item ./report.csv -Confirm:$false
+Get-MgUser -All -Confirm:$false

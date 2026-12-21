@@ -1,0 +1,11 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const vm = require("vm");
+const { exec } = require("child_process");
+
+// Text that is not fixed in the script is executed.
+const result = eval(expression);
+const fn = new Function(body);
+vm.runInThisContext(source);
+exec("ls " + directory);

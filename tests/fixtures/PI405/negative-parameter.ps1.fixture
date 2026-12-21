@@ -1,0 +1,11 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# The tenant and the subscription come from the caller. A client id is not a tenant.
+$TenantId = $args[0]
+$SubscriptionId = $args[1]
+Connect-MgGraph -TenantId $TenantId -ClientId '11111111-2222-3333-4444-555555555555' -Scopes 'User.Read.All'
+Connect-AzAccount -Tenant $TenantId
+Set-AzContext -Subscription $SubscriptionId
+Connect-ExchangeOnline -Organization $args[2]
+Get-MgUser -UserId '11111111-2222-3333-4444-555555555555'

@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit(1)
+
+import requests
+
+response = requests.get("https://files.example/data.json", timeout=10)
+checked = requests.get("https://files.example/data.json", verify=True)

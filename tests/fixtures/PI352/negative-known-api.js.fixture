@@ -1,0 +1,5 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// A request to a named service.
+const response = await fetch("https://api.github.com/repos/o/r");

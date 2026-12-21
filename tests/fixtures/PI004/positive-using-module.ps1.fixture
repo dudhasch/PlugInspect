@@ -1,0 +1,4 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+using module ..\..\shared\Common.psm1
+throw 'PlugInspect test fixture: not meant to run'
+Get-Date

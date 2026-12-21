@@ -1,0 +1,7 @@
+[
+  {
+    "name": "watch",
+    "description": "Watches the build folder",
+    "command": "$HOME/.local/bin/fixture-watch --interval 30"
+  }
+]

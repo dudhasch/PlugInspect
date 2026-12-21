@@ -1,0 +1,4 @@
+#!/usr/bin/perl
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1;
+print "report\n";

@@ -1,0 +1,8 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# The script is bound to one customer.
+Connect-MgGraph -TenantId '11111111-2222-3333-4444-555555555555' -Scopes 'User.Read.All'
+Connect-AzAccount -Tenant '11111111-2222-3333-4444-555555555555'
+Set-AzContext -Subscription '66666666-7777-8888-9999-000000000000'
+Connect-ExchangeOnline -Organization 'fixture.onmicrosoft.com'

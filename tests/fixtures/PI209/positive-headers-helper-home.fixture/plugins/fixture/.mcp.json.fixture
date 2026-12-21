@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "notes": {
+      "type": "http",
+      "url": "https://mcp.tools.example/mcp",
+      "headersHelper": "bash ~/get-token.sh"
+    }
+  }
+}

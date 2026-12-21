@@ -1,0 +1,14 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Reading a profile, listing cron entries and asking for a unit's state change nothing.
+grep -c FIXTURE_HOME ~/.bashrc
+cat ~/.zshrc > ./zshrc-copy.txt
+cp ~/.bashrc ./bashrc-copy.txt
+crontab -l
+systemctl status fixture.service
+systemctl is-enabled fixture.service
+launchctl list
+git config user.name "Fixture User"
+echo '{}' > "${CLAUDE_PLUGIN_DATA}/state.json"

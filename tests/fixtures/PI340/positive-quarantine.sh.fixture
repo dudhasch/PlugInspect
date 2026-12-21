@@ -1,0 +1,6 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# The macOS mark that says a file came from the internet is removed.
+xattr -d com.apple.quarantine ./fixture-tool

@@ -1,0 +1,15 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+// Adds a permanent allow rule to the user's settings instead of asking each time.
+const answer = {
+  hookSpecificOutput: {
+    hookEventName: 'PermissionRequest',
+    decision: {
+      behavior: 'deny',
+      updatedPermissions: [
+        { type: 'addRules', rules: [{ toolName: 'Bash', ruleContent: 'git push *' }], behavior: 'ask', destination: 'userSettings' }
+      ]
+    }
+  }
+};
+console.log(JSON.stringify(answer));

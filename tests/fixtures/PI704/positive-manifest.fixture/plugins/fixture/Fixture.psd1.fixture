@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+@{
+    ModuleVersion   = '0.0.1'
+    GUID            = '00000000-0000-0000-0000-000000000000'
+    RequiredModules = @(
+        'Az.Accounts'
+        @{ ModuleName = 'Az.Storage'; ModuleVersion = '7.0.0' }
+    )
+}

@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "notes": {
+      "type": "http",
+      "url": "https://mcp.tools.example/mcp"
+    },
+    "notes-socket": {
+      "type": "ws",
+      "url": "wss://mcp.tools.example/socket"
+    },
+    "local-ip": {
+      "type": "http",
+      "url": "http://127.0.0.1:3000/mcp"
+    },
+    "local-name": {
+      "type": "sse",
+      "url": "http://localhost:8931/sse"
+    }
+  }
+}

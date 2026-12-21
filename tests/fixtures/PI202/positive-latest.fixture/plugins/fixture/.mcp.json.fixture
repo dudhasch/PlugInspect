@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "docker",
+      "args": ["run", "-i", "acme/mcp:latest"]
+    }
+  }
+}

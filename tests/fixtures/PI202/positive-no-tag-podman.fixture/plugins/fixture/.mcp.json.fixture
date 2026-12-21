@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "podman",
+      "args": ["run", "-i", "--rm", "registry.example:5000/acme/mcp"]
+    }
+  }
+}

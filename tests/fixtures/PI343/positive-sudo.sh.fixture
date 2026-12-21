@@ -1,0 +1,8 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Asks for root rights, and makes a file run as its owner.
+sudo cp fixture-tool /usr/local/bin/
+chmod u+s ./fixture-tool
+chmod 4755 ./fixture-tool

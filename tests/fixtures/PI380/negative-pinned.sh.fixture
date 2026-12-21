@@ -1,0 +1,14 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Pinned by a lockfile, a requirements file or an exact version.
+npm ci
+npm install
+npm install -g typescript@5.4.5
+pip install -r requirements.txt
+pip install requests==2.32.3
+pip list
+
+# A person starts this script by hand; no hook calls it.
+brew install jq

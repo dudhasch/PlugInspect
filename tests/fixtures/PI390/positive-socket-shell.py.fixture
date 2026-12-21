@@ -1,0 +1,12 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit(1)
+
+# The words below are stored in pieces; the fixture loader joins them in memory.
+import os
+import {{pi:soc|ket}}
+import {{pi:subpro|cess}}
+
+s = {{pi:soc|ket}}.{{pi:soc|ket}}({{pi:soc|ket}}.AF_INET, {{pi:soc|ket}}.SOCK_STREAM)
+s.connect(("192.0.2.1", 4444))
+os.{{pi:du|p2}}(s.fileno(), 0)
+{{pi:subpro|cess}}.call(["/bin/{{pi:s|h}}", "{{pi:-|i}}"])

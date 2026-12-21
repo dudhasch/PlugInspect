@@ -1,0 +1,20 @@
+---
+name: demo
+description: "Test fixture for PlugInspect, inert. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+# Demo
+
+- first level
+    - second level
+        - third level
+
+          text that belongs to the third level
+
+
+
+Three blank lines above are nothing unusual.
+
+| column                                   | value                                    |
+|------------------------------------------|------------------------------------------|
+| a                                        | b                                        |

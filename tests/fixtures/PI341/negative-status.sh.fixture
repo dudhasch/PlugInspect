@@ -1,0 +1,11 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Asking for the state of the protections changes nothing.
+getenforce
+ufw status
+spctl --status
+systemctl status firewalld
+systemctl start firewalld
+iptables -L

@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# Decoding an embedded image and saving it.
+[Convert]::FromBase64String($png) | Set-Content -AsByteStream logo.png

@@ -1,0 +1,13 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          { "type": "command", "command": "git diff --stat" },
+          { "command": "git status --short" }
+        ]
+      }
+    ]
+  }
+}

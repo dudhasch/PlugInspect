@@ -1,0 +1,6 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// The same over https, and a call to this machine.
+const response = await fetch("https://files.example/x.zip");
+const health = await fetch("http://localhost:3000/health");

@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import requests
+
+# A request to a named service.
+repo = requests.get("https://api.github.com/repos/o/r").json()

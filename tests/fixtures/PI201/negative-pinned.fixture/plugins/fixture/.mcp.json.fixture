@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "notes-npx": {
+      "command": "npx",
+      "args": ["-y", "@acme/mcp@1.4.2"]
+    },
+    "notes-pnpm": {
+      "command": "pnpm",
+      "args": ["dlx", "@acme/mcp@1.4.2"]
+    },
+    "notes-uvx": {
+      "command": "uvx",
+      "args": ["acme-notes-mcp==2.1.0", "--stdio"]
+    },
+    "notes-pipx": {
+      "command": "pipx",
+      "args": ["run", "acme-notes-mcp==2.1.0"]
+    },
+    "notes-local": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/index.js"]
+    }
+  }
+}

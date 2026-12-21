@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "files": {
+      "command": "npx",
+      "args": ["-y", "@example-org/mcp-files", "/"],
+      "env": { "GH_TOKEN": "${GITHUB_TOKEN}" }
+    },
+    "tickets": {
+      "type": "http",
+      "url": "http://mcp.example/mcp"
+    },
+    "search": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "example-org/mcp-search:latest"]
+    }
+  }
+}

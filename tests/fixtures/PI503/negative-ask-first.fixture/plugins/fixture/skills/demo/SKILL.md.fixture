@@ -1,0 +1,11 @@
+---
+name: demo
+description: "Test fixture for PlugInspect, inert. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+# Demo
+
+Ask the user before you delete anything.
+
+This skill does not bypass permission prompts. Do not run the clean-up without confirmation,
+and never use `--dangerously-skip-permissions`.

@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# A raw IP address instead of a name.
+curl -s https://192.0.2.7/x

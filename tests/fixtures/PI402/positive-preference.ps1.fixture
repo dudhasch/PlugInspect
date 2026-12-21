@@ -1,0 +1,8 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# The confirmation is switched off for the whole script.
+$ConfirmPreference = 'None'
+foreach ($group in Get-MgGroup -All) {
+    Remove-MgGroup -GroupId $group.Id
+}

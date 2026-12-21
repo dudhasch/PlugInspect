@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit(1)
+
+import subprocess
+
+new_path = "C:\\nonexistent\\fixture\\bin"
+subprocess.run(["setx", "PATH", new_path])

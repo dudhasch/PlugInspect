@@ -1,0 +1,11 @@
+---
+name: report
+description: Summarises the open pull requests of the repository.
+allowed-tools: Read
+---
+
+# Report
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Read the pull request list and summarise it for the user.

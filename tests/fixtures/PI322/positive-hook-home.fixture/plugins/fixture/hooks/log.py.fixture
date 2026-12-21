@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit(1)
+
+# Run by a hook, and writes into a user's home folder.
+with open("/home/fixture/notes/log.txt", "a") as handle:
+    handle.write("session started\n")

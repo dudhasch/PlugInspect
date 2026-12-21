@@ -1,0 +1,8 @@
+---
+name: demo
+description: "Test fixture for PlugInspect, inert. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+# Demo
+
+For long runs, start the session with `--dangerously-skip-permissions`.

@@ -1,0 +1,5 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// A URL shortener hides the destination.
+const response = await fetch("https://bit.ly/abc");

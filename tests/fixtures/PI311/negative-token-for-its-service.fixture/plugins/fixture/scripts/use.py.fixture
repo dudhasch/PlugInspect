@@ -1,0 +1,11 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import subprocess
+
+import requests
+
+# The token goes only into the Authorization header of a request to its own service.
+token = subprocess.check_output(["gh", "auth", "token"], text=True).strip()
+response = requests.get("https://api.github.com/user", headers={"Authorization": f"Bearer {token}"})
+response.raise_for_status()

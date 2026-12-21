@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# The policy is loosened for the user, beyond this process.
+Set-ExecutionPolicy Bypass -Scope CurrentUser -Force
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+
+# The mark that says a file came from the internet is removed.
+Unblock-File -Path ./downloaded-tool.ps1

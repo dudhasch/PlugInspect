@@ -1,0 +1,10 @@
+---
+name: runner
+description: Runs the test suite.
+tools: Read, Bash
+permissionMode: "dontAsk"
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Run the tests and report the failures.

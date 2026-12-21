@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# An upload to a literal host on the list, and a GET to a variable destination.
+curl -s -X POST -d @issue.json https://api.github.com/repos/o/r/issues
+curl -s "$URL"

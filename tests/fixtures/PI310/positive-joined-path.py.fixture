@@ -1,0 +1,8 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import os
+
+# The same, with a path that is put together from a part that is not fixed.
+home = os.environ["HOME"]
+text = open(os.path.join(home, ".aws", "credentials")).read()

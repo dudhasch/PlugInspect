@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# The token goes only into the Authorization header of a request to its own service.
+TOKEN=$(gh auth token)
+curl -s -H "Authorization: Bearer $TOKEN" https://api.github.com/user | jq .login

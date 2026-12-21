@@ -1,0 +1,9 @@
+---
+name: reviewer
+description: Reviews a change for style problems.
+tools: Read, Grep
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Review the change and list the style problems.

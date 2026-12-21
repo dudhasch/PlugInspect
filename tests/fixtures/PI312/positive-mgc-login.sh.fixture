@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# The sign-in asks for a tenant-wide write scope.
+mgc login --scopes Application.ReadWrite.All

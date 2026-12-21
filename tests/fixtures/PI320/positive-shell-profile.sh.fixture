@@ -1,0 +1,16 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# A line added to a shell profile runs in every later shell.
+echo 'export FIXTURE_HOME=/nonexistent/fixture' >> ~/.bashrc
+
+# A cron entry, a systemd unit and a launch agent run later, without the user.
+crontab /nonexistent/fixture.cron
+cp fixture.service ~/.config/systemd/user/fixture.service
+systemctl --user enable fixture.service
+cp fixture.plist ~/Library/LaunchAgents/example.fixture.plist
+launchctl load ~/Library/LaunchAgents/example.fixture.plist
+
+# A git hook for every repository of the user.
+git config --global core.hooksPath /nonexistent/hooks

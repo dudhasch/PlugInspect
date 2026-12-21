@@ -1,0 +1,12 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# Exact versions from the default gallery.
+Install-Module Microsoft.Graph -RequiredVersion 2.25.0
+Install-Module -Name Az.Accounts -RequiredVersion 3.0.4 -Repository PSGallery -Scope CurrentUser
+Install-PSResource -Name Pester -Version '5.6.1'
+
+# Looking at what is installed, and loading it, installs nothing.
+Get-InstalledModule -Name Microsoft.Graph
+Import-Module Microsoft.Graph.Users
+Get-PSRepository

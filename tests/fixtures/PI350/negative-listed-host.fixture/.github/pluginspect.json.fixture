@@ -1,0 +1,4 @@
+{
+  "allowedHosts": ["graph.microsoft.com", "api.github.com"],
+  "downloadHosts": ["github.com"]
+}

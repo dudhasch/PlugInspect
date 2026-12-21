@@ -1,0 +1,14 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# A temp folder the script created itself, fixed project folders, a single file.
+tmp="$(mktemp -d)"
+rm -rf "$tmp"
+rm -rf node_modules ./build
+rm -rf "${CLAUDE_PLUGIN_DATA}/cache"
+rm -f "$1"
+
+# A person starts this script by hand; no hook calls it.
+git clean -fdx
+git branch -d merged-topic

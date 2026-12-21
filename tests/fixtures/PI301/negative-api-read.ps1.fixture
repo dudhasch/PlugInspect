@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# A request whose answer is data, not code.
+$me = Invoke-RestMethod https://graph.microsoft.com/v1.0/me
+Write-Output $me.displayName

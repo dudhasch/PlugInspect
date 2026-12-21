@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PlugInspect test fixture: not meant to run'
+
+# Data is sent to a host on the list.
+Invoke-RestMethod https://graph.microsoft.com/v1.0/users -Method Post -Body $b

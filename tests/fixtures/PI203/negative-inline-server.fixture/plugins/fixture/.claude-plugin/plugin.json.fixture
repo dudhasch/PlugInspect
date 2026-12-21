@@ -1,0 +1,11 @@
+{
+  "name": "fixture",
+  "version": "0.0.1",
+  "description": "PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN",
+  "mcpServers": {
+    "notes": {
+      "command": "npx",
+      "args": ["-y", "@acme/mcp@1.4.2"]
+    }
+  }
+}

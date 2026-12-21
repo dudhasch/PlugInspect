@@ -1,0 +1,9 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const { rmSync } = require('fs');
+const { join } = require('path');
+
+// A recursive delete of whatever the arguments hold.
+const [base, name] = process.argv.slice(2);
+rmSync(join(base, name), { recursive: true, force: true });

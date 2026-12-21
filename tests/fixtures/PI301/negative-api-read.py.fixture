@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import json
+import urllib.request
+
+# A request whose answer is parsed as JSON.
+me = json.loads(urllib.request.urlopen("https://graph.microsoft.com/v1.0/me").read())
+print(me["displayName"])

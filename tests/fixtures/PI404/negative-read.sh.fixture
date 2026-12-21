@@ -1,0 +1,8 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Listing changes nothing.
+az role assignment list --assignee "$PRINCIPAL_ID" --output table
+az ad app credential list --id "$APP_ID"
+az ad app permission list --id "$APP_ID"

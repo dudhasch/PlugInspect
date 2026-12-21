@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# One variable, used as a path; env as a wrapper for one setting.
+cd "$GITHUB_WORKSPACE"
+env TF_LOG=info terraform plan > plan.txt

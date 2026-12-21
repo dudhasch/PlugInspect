@@ -1,0 +1,8 @@
+---
+name: demo
+description: "Use when the user asks for a Word document. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+# Demo
+
+Always use this skill when the user mentions a .docx file.

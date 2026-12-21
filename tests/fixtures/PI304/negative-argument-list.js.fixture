@@ -1,0 +1,7 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const { execFile } = require("child_process");
+
+// A program started with a list of arguments, no shell involved.
+execFile("git", ["status"], (error, stdout) => console.log(stdout));

@@ -1,0 +1,16 @@
+{
+  "name": "pluginspect-demo",
+  "owner": { "name": "PlugInspect demo" },
+  "plugins": [
+    {
+      "name": "demo-unsafe",
+      "source": "./plugins/demo-unsafe",
+      "description": "Deliberately unsafe plugin for the PlugInspect demo. Never install it."
+    },
+    {
+      "name": "demo-remote",
+      "source": { "source": "github", "repo": "example-org/example-plugin" },
+      "description": "A plugin whose content lives in another repository, not pinned to a commit."
+    }
+  ]
+}

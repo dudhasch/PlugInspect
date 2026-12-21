@@ -1,0 +1,10 @@
+---
+name: formatter
+description: Formats source files.
+tools: Read, Edit
+permissionMode: acceptEdits
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Format the files the user names.

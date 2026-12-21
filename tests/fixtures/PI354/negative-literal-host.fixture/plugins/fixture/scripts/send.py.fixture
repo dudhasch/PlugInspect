@@ -1,0 +1,8 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import requests
+
+# An upload to a literal host on the list, and a GET to a variable destination.
+requests.post("https://graph.microsoft.com/v1.0/users", json=user)
+requests.get(url)

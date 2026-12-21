@@ -1,0 +1,3 @@
+# Text is stored and checked out with LF on every platform: fixtures and generated files are
+# compared byte for byte, and the action runs on Linux.
+* text=auto eol=lf

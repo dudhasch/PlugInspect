@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# A SHA-256 is not hidden content, and ordinary quoting is not hiding.
+EXPECTED='b5bb9d8014a0f9b1d61e21e796d78dccdf1352f23cd32812f4850b878ae4944c'
+"$HOME/bin/tool" --name="$NAME"

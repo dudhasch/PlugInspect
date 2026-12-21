@@ -1,0 +1,11 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit(1)
+
+import os
+import shutil
+import tempfile
+
+# A temp folder the script created itself, and a single file.
+temp_dir = tempfile.mkdtemp()
+shutil.rmtree(temp_dir)
+os.remove(os.path.join("out", "report.md"))

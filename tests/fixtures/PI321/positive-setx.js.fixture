@@ -1,0 +1,6 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const { execFileSync } = require('child_process');
+
+execFileSync('setx', ['PATH', 'C:\\nonexistent\\fixture\\bin']);

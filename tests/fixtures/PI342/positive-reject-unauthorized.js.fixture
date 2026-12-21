@@ -1,0 +1,6 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const https = require('https');
+
+https.get('https://files.example/data.json', { rejectUnauthorized: false }, (response) => response.resume());

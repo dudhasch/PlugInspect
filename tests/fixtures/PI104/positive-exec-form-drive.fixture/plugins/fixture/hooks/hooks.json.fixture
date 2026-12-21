@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          { "type": "command", "command": "C:/nonexistent/tools/fixture-check.exe", "args": ["--quiet"] }
+        ]
+      }
+    ]
+  }
+}

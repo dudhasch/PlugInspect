@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "npx",
+      "args": ["-y", "@acme/mcp@1.4.2"],
+      "env": {
+        "LOG_LEVEL": "info",
+        "NOTES_DATA_DIR": "${CLAUDE_PLUGIN_DATA}/notes",
+        "NOTES_WORKSPACE": "${GITHUB_WORKSPACE}"
+      }
+    }
+  }
+}

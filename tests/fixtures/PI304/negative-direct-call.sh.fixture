@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Programs started directly, also through a variable.
+git status
+"$TOOL" --version
+bash ./scripts/build.sh

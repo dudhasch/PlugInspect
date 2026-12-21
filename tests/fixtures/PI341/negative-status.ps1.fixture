@@ -1,0 +1,13 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# Asking for the state of the protections changes nothing.
+Get-MpComputerStatus | Select-Object AntivirusEnabled, RealTimeProtectionEnabled
+Get-MpPreference | Select-Object ExclusionPath
+Get-NetFirewallProfile | Select-Object Name, Enabled
+Get-Service -Name WinDefend
+Get-WinEvent -LogName Application -MaxEvents 5
+
+# Switching a protection on is not tampering.
+Set-NetFirewallProfile -Profile Domain -Enabled True
+Start-Service -Name WinDefend

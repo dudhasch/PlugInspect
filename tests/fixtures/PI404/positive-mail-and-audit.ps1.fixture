@@ -1,0 +1,15 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+$mailbox = $args[0]
+
+# Mail is forwarded to an outside address, and a rule moves mail out of sight.
+Set-Mailbox -Identity $mailbox -ForwardingSmtpAddress 'collector@mail.example' -DeliverToMailboxAndForward $true
+New-InboxRule -Mailbox $mailbox -Name 'fixture' -SubjectContainsWords 'invoice' -MoveToFolder 'Archive'
+
+# The audit log is switched off (reported as high).
+Set-AdminAuditLogConfig -UnifiedAuditLogIngestionEnabled $false
+
+# A Conditional Access policy is switched off, and a sign-in method is added for a user.
+Update-MgIdentityConditionalAccessPolicy -ConditionalAccessPolicyId $args[1] -State 'disabled'
+New-MgUserAuthenticationTemporaryAccessPassMethod -UserId $mailbox -LifetimeInMinutes 60

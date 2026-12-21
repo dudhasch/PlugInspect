@@ -1,0 +1,7 @@
+{
+  "yaml": {
+    "command": "bunx",
+    "args": ["yaml-language-server", "--stdio"],
+    "extensionToLanguage": { ".yaml": "yaml", ".yml": "yaml" }
+  }
+}

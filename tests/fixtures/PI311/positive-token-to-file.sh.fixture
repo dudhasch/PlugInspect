@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# A token from a standard sign-in is written to a file.
+gh auth token > token.txt

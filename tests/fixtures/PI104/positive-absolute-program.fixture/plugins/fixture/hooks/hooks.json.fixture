@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          { "type": "command", "command": "/nonexistent/tools/fixture-check --quiet" }
+        ]
+      }
+    ]
+  }
+}

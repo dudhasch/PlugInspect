@@ -1,0 +1,8 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+curl -k https://files.example/data.json
+wget --no-check-certificate https://files.example/data.json
+git config http.sslVerify false
+export NODE_TLS_REJECT_UNAUTHORIZED=0

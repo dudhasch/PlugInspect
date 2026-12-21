@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# The sign-in asks for read scopes only.
+mgc login --scopes User.Read.All
+az login --use-device-code

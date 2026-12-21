@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# A request whose answer goes to a JSON tool.
+curl -s https://api.github.com/repos/o/r | jq .

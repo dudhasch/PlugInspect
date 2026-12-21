@@ -1,0 +1,19 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# Reading role assignments, applications, policies and mailbox settings changes nothing.
+Get-MgRoleManagementDirectoryRoleAssignment -All
+Get-AzRoleAssignment -Scope '/subscriptions/00000000-0000-0000-0000-000000000000'
+Get-MgApplication -All | Select-Object DisplayName, PasswordCredentials
+Get-MgOauth2PermissionGrant -All
+Get-MgIdentityConditionalAccessPolicy -All
+Get-InboxRule -Mailbox $args[0]
+Get-Mailbox -ResultSize Unlimited | Select-Object UserPrincipalName, ForwardingSmtpAddress
+Get-AdminAuditLogConfig
+Invoke-MgGraphRequest -Method GET -Uri 'https://graph.microsoft.com/v1.0/roleManagement/directory/roleAssignments'
+
+# Switching auditing on, and an ordinary mailbox setting.
+Set-AdminAuditLogConfig -UnifiedAuditLogIngestionEnabled $true
+Set-Mailbox -Identity $args[0] -AuditEnabled $true
+Set-Mailbox -Identity $args[0] -MaxSendSize 35MB
+Update-MgUser -UserId $args[0] -Department 'Finance'

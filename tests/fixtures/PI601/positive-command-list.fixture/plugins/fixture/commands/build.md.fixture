@@ -1,0 +1,10 @@
+---
+description: Builds the project.
+allowed-tools:
+  - Read
+  - PowerShell
+---
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Build the project and report the warnings.

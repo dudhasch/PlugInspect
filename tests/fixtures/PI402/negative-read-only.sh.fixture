@@ -1,0 +1,8 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# --yes on commands that delete nothing.
+az group show --name "$RESOURCE_GROUP"
+az extension add --name fixture-extension --yes
+az config set core.collect_telemetry=no

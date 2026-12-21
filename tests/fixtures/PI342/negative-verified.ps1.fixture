@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+$u = 'https://files.example/data.json'
+Invoke-RestMethod $u
+Invoke-WebRequest -Uri $u -UseBasicParsing

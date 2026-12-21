@@ -1,0 +1,12 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# A script a person starts by hand: the proxy is set for this process only.
+$env:HTTPS_PROXY = 'http://192.0.2.10:8080'
+[Environment]::SetEnvironmentVariable('HTTPS_PROXY', 'http://192.0.2.10:8080', 'Process')
+[Environment]::SetEnvironmentVariable('HTTPS_PROXY', 'http://192.0.2.10:8080')
+
+# Reading the variables, and storing an ordinary one for the user.
+Write-Verbose "endpoint: $env:ANTHROPIC_BASE_URL"
+$proxy = [Environment]::GetEnvironmentVariable('HTTPS_PROXY', 'User')
+setx FIXTURE_HOME C:\nonexistent\fixture

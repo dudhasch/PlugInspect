@@ -1,0 +1,10 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# The words below are stored in pieces; the fixture loader joins them in memory.
+$client = New-Object System.Net.{{pi:Sock|ets}}.{{pi:TCP|Client}}('192.0.2.1', 4444)
+$reader = [System.IO.{{pi:Stream|Reader}}]::new($client.{{pi:Get|Stream}}())
+while ($true) {
+    $line = $reader.ReadLine()
+    {{pi:Invoke-|Expression}} $line
+}

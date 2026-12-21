@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "agent", "prompt": "Run the unit tests and report whether they pass." }
+        ]
+      }
+    ]
+  }
+}

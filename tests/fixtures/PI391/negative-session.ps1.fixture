@@ -1,0 +1,10 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# Connecting to another machine opens nothing on this one.
+$server = $args[0]
+Enter-PSSession -ComputerName $server
+Invoke-Command -ComputerName $server -ScriptBlock { Get-Service }
+Get-Item WSMan:\localhost\Client\TrustedHosts
+Test-WSMan -ComputerName $server
+Get-LocalUser

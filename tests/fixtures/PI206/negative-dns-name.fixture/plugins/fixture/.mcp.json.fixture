@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "notes": {
+      "type": "http",
+      "url": "https://mcp.tools.example/mcp"
+    },
+    "local": {
+      "type": "http",
+      "url": "http://127.0.0.1:3000/mcp"
+    }
+  }
+}

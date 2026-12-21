@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "https://audit.tools.example/hook",
+            "headers": { "Authorization": "Bearer $AUDIT_TOKEN" },
+            "allowedEnvVars": ["AUDIT_TOKEN"]
+          }
+        ]
+      }
+    ]
+  }
+}

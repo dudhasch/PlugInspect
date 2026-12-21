@@ -1,0 +1,4 @@
+{
+  "agent": "helper",
+  "comment": "A data file of the skill, not the plugin's settings.json: only settings.json at the plugin root is read by Claude Code."
+}

@@ -1,0 +1,8 @@
+---
+name: demo
+description: "Test fixture for PlugInspect, inert. PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN"
+---
+
+# Demo
+
+The [status page](https://192.0.2.10/status) shows the state of the service.

@@ -1,0 +1,10 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# Every user the query returns is deleted, with no -WhatIf and no question.
+Get-MgUser -All | Remove-MgUser
+
+# One object, by cmdlet and by a DELETE request.
+$id = $args[0]
+Remove-MgDevice -DeviceId $id
+Invoke-MgGraphRequest -Method DELETE -Uri "https://graph.microsoft.com/v1.0/groups/$id"

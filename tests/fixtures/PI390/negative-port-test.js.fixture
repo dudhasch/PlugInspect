@@ -1,0 +1,9 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const net = require('net');
+const { execFileSync } = require('child_process');
+
+// A reachability test, and a fixed command that is no shell.
+const probe = net.connect(443, 'files.example', () => probe.end());
+const status = execFileSync('git', ['status', '--short']);

@@ -1,0 +1,14 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# Reading the plugin's own configuration and the user's settings changes nothing.
+$config = Get-Content "$env:CLAUDE_PLUGIN_ROOT/config.json" -Raw | ConvertFrom-Json
+$settings = Get-Content "$HOME/.claude/settings.json" -Raw | ConvertFrom-Json
+Copy-Item "$HOME/.claude/settings.json" -Destination ./settings-backup.json
+
+# The plugin's own state goes into its data folder.
+Set-Content -Path "$env:CLAUDE_PLUGIN_DATA/settings.json" -Value ($config | ConvertTo-Json)
+
+# Asking the CLI for information.
+claude --version
+claude mcp list

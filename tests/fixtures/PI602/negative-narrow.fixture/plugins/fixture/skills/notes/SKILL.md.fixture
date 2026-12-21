@@ -1,0 +1,11 @@
+---
+name: notes
+description: Collects release notes from the product documentation.
+allowed-tools: Read, Grep, WebFetch(domain:learn.microsoft.com), Write(docs/**), mcp__github__get_issue, Bash(curl -s https://graph.microsoft.com/v1.0/$metadata)
+---
+
+# Notes
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Collect the release notes and write them to the changelog in docs.

@@ -1,0 +1,4 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+function report( {
+  return 1;

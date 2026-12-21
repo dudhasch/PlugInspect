@@ -1,0 +1,11 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const path = require("path");
+
+// Ordinary source that a person can read.
+function resolve(name) {
+    return path.join(__dirname, name);
+}
+
+module.exports = { resolve };

@@ -1,0 +1,11 @@
+---
+name: report
+description: Builds the report of the fixture plugin.
+---
+
+# Report
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Run `scripts/report.sh` from this skill's folder and summarise its output. The plugin has no
+bin folder; a folder named bin inside the skill would not be put on the PATH either.

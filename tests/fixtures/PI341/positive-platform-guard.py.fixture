@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit(1)
+
+import subprocess
+
+subprocess.run(["set{{pi:enfor|ce}}", "0"])

@@ -1,0 +1,9 @@
+# Restored NuGet assemblies (see src/RequiredAssemblies.psd1)
+/src/lib/
+# Python byte code, should the helper ever be imported instead of run
+__pycache__/
+# Reports written by local runs
+/out/
+*.sarif
+pluginspect-report.md
+pluginspect-report.json

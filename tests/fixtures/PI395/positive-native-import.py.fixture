@@ -1,0 +1,7 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit(1)
+
+# The words below are stored in pieces; the fixture loader joins them in memory.
+import ctypes
+
+address = ctypes.windll.kernel32.Virtual{{pi:Al|loc}}(0, 4096, 0x3000, 0x04)

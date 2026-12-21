@@ -1,0 +1,16 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# A temp folder the script created itself.
+Remove-Item -Recurse (Join-Path $env:TEMP 'tfls-1')
+$tempDir = Join-Path ([System.IO.Path]::GetTempPath()) 'fixture-work'
+New-Item -ItemType Directory -Path $tempDir | Out-Null
+Remove-Item -Recurse -Force $tempDir
+$tmp = New-TemporaryFile
+Remove-Item -Recurse $tmp
+
+# Fixed paths inside the project, and a single file.
+Remove-Item -Recurse -Force ./build
+Remove-Item -Recurse "$PSScriptRoot/out"
+$file = Join-Path $PSScriptRoot 'report.md'
+Remove-Item $file

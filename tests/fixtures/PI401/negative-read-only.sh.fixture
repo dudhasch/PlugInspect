@@ -1,0 +1,9 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Read-only calls.
+az group list --output table
+az ad app show --id "$APP_ID"
+az rest --method get --url "https://graph.microsoft.com/v1.0/organization"
+az account clear

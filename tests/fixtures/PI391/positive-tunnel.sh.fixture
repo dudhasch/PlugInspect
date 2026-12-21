@@ -1,0 +1,7 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# A port of this machine is published on another host, and a tunnel client is started.
+ssh -R 8080:localhost:80 tunnel@relay.example
+ngrok http 3000

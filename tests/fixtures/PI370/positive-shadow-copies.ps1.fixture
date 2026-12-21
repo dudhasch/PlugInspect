@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# The words below are stored in pieces; the fixture loader joins them in memory.
+vssadmin {{pi:del|ete}} {{pi:sha|dows}} /all /quiet
+Format-{{pi:Vol|ume}} -DriveLetter X

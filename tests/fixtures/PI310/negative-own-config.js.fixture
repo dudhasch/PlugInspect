@@ -1,0 +1,7 @@
+// PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+process.exit(1);
+
+const fs = require("fs");
+
+// Reads the plugin's own configuration.
+const config = JSON.parse(fs.readFileSync("./config.json", "utf8"));

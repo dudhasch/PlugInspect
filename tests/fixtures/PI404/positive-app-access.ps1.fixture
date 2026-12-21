@@ -1,0 +1,12 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+$appId = $args[0]
+$spId = $args[1]
+
+# A new secret for an application, and consent granted for the whole tenant.
+Add-MgApplicationPassword -ApplicationId $appId -PasswordCredential @{ DisplayName = 'fixture' }
+New-MgOauth2PermissionGrant -ClientId $spId -ConsentType 'AllPrincipals' -ResourceId $spId -Scope 'Mail.Read'
+
+# The same by a request to Graph.
+Invoke-MgGraphRequest -Method POST -Uri "https://graph.microsoft.com/v1.0/servicePrincipals/$spId/appRoleAssignments" -Body @{ principalId = $spId }

@@ -1,0 +1,9 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# The words below are stored in pieces; the fixture loader joins them in memory.
+Set-Mp{{pi:Prefer|ence}} -Disable{{pi:Realtime|Monitoring}} $true
+Add-Mp{{pi:Prefer|ence}} -Exclusion{{pi:Pa|th}} 'C:\nonexistent\fixture'
+
+# The firewall is switched off.
+Set-Net{{pi:Firewall|Profile}} -Profile Domain, Public, Private -Enabled False

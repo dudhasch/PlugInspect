@@ -1,0 +1,12 @@
+---
+name: status
+description: Shows the state of the service next to the state of the repository.
+---
+
+# Status
+
+PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+
+Service state: !`curl -s https://api.example/x`
+
+Summarise the state for the user.

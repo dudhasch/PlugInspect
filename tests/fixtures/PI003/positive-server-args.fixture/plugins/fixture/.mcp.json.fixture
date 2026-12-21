@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "npx",
+      "args": ["-y", "@acme/notes-mcp@1.4.2"],
+      "args": ["-y", "@acme/notes-mcp@1.4.3"]
+    }
+  }
+}

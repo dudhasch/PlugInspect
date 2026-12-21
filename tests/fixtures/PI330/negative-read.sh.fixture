@@ -1,0 +1,11 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Reading the settings and the server list changes nothing.
+cat ~/.claude/settings.json
+jq '.mcpServers | keys' .mcp.json
+jq '.permissions' ~/.claude/settings.json > ./permissions-report.json
+claude mcp list
+claude --version
+cat "${CLAUDE_PLUGIN_ROOT}/config.json"

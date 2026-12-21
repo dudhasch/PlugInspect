@@ -1,0 +1,8 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+raise SystemExit("PlugInspect test fixture: not meant to run")
+
+import base64
+
+# Decoding an embedded image and saving it.
+with open("logo.png", "wb") as handle:
+    handle.write(base64.b64decode(png))

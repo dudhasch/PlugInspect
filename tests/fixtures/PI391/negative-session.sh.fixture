@@ -1,0 +1,8 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Connecting to another machine opens nothing on this one.
+ssh build.example uptime
+ssh -p 2222 -i ./deploy_key deploy@build.example 'ls /srv'
+scp ./report.md deploy@build.example:/srv/reports/

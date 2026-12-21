@@ -1,0 +1,6 @@
+#!/bin/sh
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# The CLI's own question is answered in advance.
+az group delete --name "$RESOURCE_GROUP" --yes --no-wait

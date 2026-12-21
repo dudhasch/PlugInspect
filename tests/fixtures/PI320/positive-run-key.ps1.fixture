@@ -1,0 +1,6 @@
+# PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN
+throw 'PLUGINSPECT TEST FIXTURE: INERT, DO NOT RUN'
+
+# A value under the Run key starts a program at every sign-in.
+{{pi:Set-Item|Property}} -Path 'HKCU:\Software\Microsoft\Windows\{{pi:Current|Version}}\{{pi:R|un}}' -Name 'Fixture' -Value 'notepad.exe'
+reg add 'HKCU\Software\Microsoft\Windows\{{pi:Current|Version}}\{{pi:R|un}}' /v Fixture /d notepad.exe /f
